@@ -167,5 +167,6 @@ This project is for educational and portfolio purposes only. All Coinbase brandi
 
 ## Author
 
-**Derrick Oware**
+**Cheryl Abena Kwakye*
+
 Built as a frontend portfolio project recreating the Coinbase homepage with live crypto data integration.
